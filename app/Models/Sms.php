@@ -10,8 +10,8 @@ class Sms extends Model
     {
         $number = $phone;
         $message = $message;
-        $api_key = "uZFfhRhEUvm4d7z18bAf";
-        $senderid = "8809648904991";
+        $api_key = "**********";
+        $senderid = "**********";
         $url = "http://bulksmsbd.net/api/smsapi";
 
         $data = [
